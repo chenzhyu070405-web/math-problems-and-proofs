@@ -1,0 +1,13 @@
+name = "minnie_periodicity"
+version = "1.0.0"
+defaultTargets = ["Minnie", "Cycles"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "Minnie"
+
+[[lean_lib]]
+name = "Cycles"
