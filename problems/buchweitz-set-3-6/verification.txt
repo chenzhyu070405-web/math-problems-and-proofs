@@ -1,0 +1,121 @@
+NUMERICAL SEMIGROUPS WITH BUCHWEITZ SET {3,6}
+Verification record. 30 November 2026 (America/Los_Angeles).
+
+Official Lean release and native proof check
+Lean (version 4.28.0, x86_64-w64-windows-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Archive: lean-4.28.0-windows.tar.zst
+Official SHA-256 verified before use: 675c255b8b7c5449aa4bd09dee818b93d03a00eba7544a23733b2771c32ca9c8
+Release: https://github.com/leanprover/lean4/releases/tag/v4.28.0
+Buchweitz.lean SHA-256: 57c1717b35d0ddf1d1247a8a96875c32503bf9ce78a34e8e12db5e711d678216
+Audit.lean SHA-256: 7d618ffa9c5c2e9ad9bf22c8a25a89db01e7659149c7951c32c207cb9b710c87
+
+Reproduction from this directory with Lean 4.28.0 and its standard library:
+  lean -DautoImplicit=false -DwarningAsError=true -o Buchweitz.olean Buchweitz.lean
+  Set LEAN_PATH to the directory containing the resulting Buchweitz.olean.
+  PowerShell: $env:LEAN_PATH=(Get-Location).Path
+  POSIX shell: export LEAN_PATH="$PWD"
+  lean -DautoImplicit=false -DwarningAsError=true Audit.lean
+  leanchecker --fresh --verbose Buchweitz
+  python check_counts.py
+
+Native compilation (exit 0):
+Buchweitz.buchweitz_exact (r n : Nat) : Buchweitz.InBuch (Buchweitz.Gap r) n ↔ n = 3 ∨ n = 6
+Buchweitz.family_theorem (r : Nat) :
+  Buchweitz.IsNumericalSemigroup (Buchweitz.S r) ∧
+    (Buchweitz.card fun x => ¬Buchweitz.S r x) = Buchweitz.m r + 3 ∧
+      ∀ (n : Nat), Buchweitz.InBuch (fun x => ¬Buchweitz.S r x) n ↔ n = 3 ∨ n = 6
+
+Transitive axiom audit on the imported final module (exit 0):
+Buchweitz.buchweitz_exact (r n : Nat) : Buchweitz.InBuch (Buchweitz.Gap r) n ↔ n = 3 ∨ n = 6
+Buchweitz.family_theorem (r : Nat) :
+  Buchweitz.IsNumericalSemigroup (Buchweitz.S r) ∧
+    (Buchweitz.card fun x => ¬Buchweitz.S r x) = Buchweitz.m r + 3 ∧
+      ∀ (n : Nat), Buchweitz.InBuch (fun x => ¬Buchweitz.S r x) n ↔ n = 3 ∨ n = 6
+'Buchweitz.semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.distinct_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.conductor' depends on axioms: [propext, Quot.sound]
+'Buchweitz.beta_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.buchweitz_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.noninterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.nonunimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.no_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchweitz.family_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Kernel replay from a fresh environment (exit 0):
+replaying Buchweitz with --fresh
+
+All mathematical declarations are in Buchweitz.lean, which imports Init only.
+The auxiliary audit contains no mathematical assumptions. The certificate
+checks the whole family and the entire tail n >= 8. There are no placeholders,
+user-declared axioms, or native computation oracles in the proof.
+
+Deliberately false test, in a separate temporary source (expected exit 1):
+  example : Buchweitz.InBuch (Buchweitz.Gap 0) 4 :=
+    (Buchweitz.buchweitz_exact 0 4).mpr (by decide)
+FalseFourthOrder.lean:3:42: error: Tactic `decide` proved that the proposition
+  4 = 3 ∨ 4 = 6
+is false
+
+Direct sumsets of the original gaps, Python 3.12.14 (exit 0):
+scale 1, genus 61
+order   distinct sums   threshold   excess
+    1              61          60        1
+    2             180         180        0
+    3             301         300        1
+    4             420         420        0
+    5             540         540        0
+    6             661         660        1
+    7             780         780        0
+    8             898         900       -2
+    9            1012        1020       -8
+   10            1126        1140      -14
+   11            1240        1260      -20
+   12            1354        1380      -26
+scale 2, genus 119
+order   distinct sums   threshold   excess
+    1             119         118        1
+    2             354         354        0
+    3             591         590        1
+    4             826         826        0
+    5            1062        1062        0
+    6            1299        1298        1
+    7            1534        1534        0
+    8            1768        1770       -2
+    9            1998        2006       -8
+   10            2228        2242      -14
+   11            2458        2478      -20
+   12            2688        2714      -26
+scale 3, genus 177
+order   distinct sums   threshold   excess
+    1             177         176        1
+    2             528         528        0
+    3             881         880        1
+    4            1232        1232        0
+    5            1584        1584        0
+    6            1937        1936        1
+    7            2288        2288        0
+    8            2638        2640       -2
+    9            2984        2992       -8
+   10            3330        3344      -14
+   11            3676        3696      -20
+   12            4022        4048      -26
+
+Provenance of the problem and priority check
+The 2020 preprint arXiv:2011.09187, published in volume 54 (2023),
+asks Question 4.1 for finite integer sets and specifically for gapsets.
+The same question appears on slide 19 of the authors' July 2024 talk in Jerez.
+  https://doi.org/10.1007/s00574-022-00322-8
+  https://arxiv.org/abs/2011.09187
+  https://imns2024.uca.es/wp-content/uploads/2024/07/Marin_Aragon_Jerez_24.pdf#page=19
+Searches combined 'Buchweitz set', 'numerical semigroup', 'gapset', 'interval',
+'disconnected', 'noninterval', 'counterexample', 'unimodality', 'Question 4.1',
+and the original authors' names. These searches, the primary article, talk,
+2024 thesis abstract, and the available OpenAlex forward-citation results
+were checked. No earlier public resolution of the interval question was
+identified through this search. Priority is a bibliographic finding rather
+than a proposition certified by Lean. A valley of negative excess is already
+implicit in equation (6) of the source paper. The theorem here separates
+strictly positive orders for an actual numerical-semigroup gapset.
+  https://api.openalex.org/works/W4311607197
+  https://repositorio.ufjf.br/items/b015a8b1-3a10-4120-bae2-7207a0595964
