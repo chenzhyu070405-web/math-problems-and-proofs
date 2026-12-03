@@ -101,7 +101,7 @@ order   distinct sums   threshold   excess
    11            3676        3696      -20
    12            4022        4048      -26
 
-Provenance of the problem and priority check
+Provenance and related work (updated December 3, 2026)
 The 2020 preprint arXiv:2011.09187, published in volume 54 (2023),
 asks Question 4.1 for finite integer sets and specifically for gapsets.
 The same question appears on slide 19 of the authors' July 2024 talk in Jerez.
@@ -112,10 +112,19 @@ Searches combined 'Buchweitz set', 'numerical semigroup', 'gapset', 'interval',
 'disconnected', 'noninterval', 'counterexample', 'unimodality', 'Question 4.1',
 and the original authors' names. These searches, the primary article, talk,
 2024 thesis abstract, and the available OpenAlex forward-citation results
-were checked. No earlier public resolution of the interval question was
-identified through this search. Priority is a bibliographic finding rather
-than a proposition certified by Lean. A valley of negative excess is already
-implicit in equation (6) of the source paper. The theorem here separates
-strictly positive orders for an actual numerical-semigroup gapset.
+were checked in the original search. A later check found contemporaneous
+public work from The Omega Institute's trureturing project on December 1,
+2026: explicit noninterval examples with supports {2,6} and {2,4}, and a
+written universal realization result for Question 4.3. The {2,4} example
+appeared before the earliest verified public GitHub commit of this preprint.
+This dates the public records, not private discovery or earlier circulation.
+No priority claim is made. The Lean audit concerns only the theorem in this
+repository, not the external results or their chronology.
+  https://github.com/the-omega-institute/trureturing/issues/36960#issuecomment-7297256522
+  https://github.com/the-omega-institute/trureturing/issues/36960#issuecomment-7297374786
+  https://github.com/the-omega-institute/trureturing/pull/37248
+A valley of negative excess is already implicit in equation (6) of the source
+paper. The theorem here separates strictly positive orders for an actual
+numerical-semigroup gapset.
   https://api.openalex.org/works/W4311607197
   https://repositorio.ufjf.br/items/b015a8b1-3a10-4120-bae2-7207a0595964

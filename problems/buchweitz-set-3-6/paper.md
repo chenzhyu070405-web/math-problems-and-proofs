@@ -4,7 +4,7 @@
 
 **GPT and Zhiyu Chen**
 
-Preprint · November 30, 2026
+Preprint · November 30, 2026 · Related work updated December 3, 2026
 
 **Abstract.** Can the orders at which a numerical semigroup violates Buchweitz’s inequality be separated by orders of equality? We construct infinitely many numerical semigroups whose Buchweitz set is exactly {3,6}, answering a question of Eliahou, García-García, Marín-Aragón and Vigneron-Tenorio. The member of multiplicity 58 has gaps 1 through 57 together with 72, 108, 109 and 115. An agent-assisted search identified the four exceptional gaps. The proof splits each iterated sumset into an interval and a scaled copy of a subset of 58 positions. The subset stabilizes at order eight, so the calculation covers every order and every scale. Direct enumeration from the original gaps checks the small orders independently. A Lean formalization and fresh kernel replay verify the whole family. The two intervening orders meet the bound exactly, providing a boundary case for implementations of the strict inequality.
 
@@ -34,11 +34,13 @@ Here and below a closed interval with integer endpoints contains every integer b
 
 For every $t$, the values of $\beta_{G_t}$ at orders $3,4,5,6$ are respectively $1,0,0,1$. Any function that is weakly increasing up to a peak and weakly decreasing afterwards has interval strict upper level sets. These four values violate that necessary condition on the domain $n\ge2$. They also show how narrowly the interval property can fail. Declaring equality a successful test would erase both intervening failures.
 
-## Prior results
+## Prior and contemporaneous work
 
 Eliahou et al. proved that every numerical semigroup of genus at least two has a finite Buchweitz set. They constructed interval examples of unbounded length and others whose first successful order is arbitrarily large [1, Theorem 3.3 and Propositions 3.4–3.7]. Their constructions use reflection in the largest gap to expose a long interval in a sumset. We use the same operation. The change is in the four points retained below that interval and in the orders at which the sums of those points coincide. Marín-Aragón presented the interval question again in July 2024 [2, slide 19].
 
 Question 4.2 of [1] asks about unimodality of the signed excess. There is already a dip below zero in the authors' own polynomial for Proposition 3.7. Substituting the parameter $k=1$ into their equation (6) gives $-2,-4,-2$ at orders $2,3,7$. That dip leaves the positive orders contiguous in their example. The contribution here is a dip that separates the positive orders themselves. This distinction also explains why measuring only the maximum excess would lose the information needed for Question 4.1.
+
+On December 1, 2026, The Omega Institute’s *trureturing* project publicly documented depth-two gapsets with Buchweitz sets $\{2,6\}$ and $\{2,4\}$ [3]. The same day it posted a written construction that realizes every finite subset of $\{2,3,\ldots\}$ as the Buchweitz set of infinitely many depth-two numerical semigroups [4], addressing Question 4.3. These are contemporaneous public results; we make no claim of priority for resolving the interval question. The present paper gives a separate four-extra-gap construction starting at multiplicity 58, with equality at both intervening orders and a Lean verification of this particular family.
 
 ## Search and verification design
 
@@ -89,7 +91,7 @@ An additional check deliberately asserted that order four belongs to the Buchwei
 
 ## Scope
 
-The construction determines one disconnected Buchweitz set. It leaves open Question 4.3 of [1], which asks which prescribed finite sets can occur. The four small summands also do not establish the least genus at which a disconnected Buchweitz set occurs. The search varied a restricted pattern, and smaller semigroups could have different gap configurations. The independent calculation at finitely many scales is a check on the implementation. The argument for unbounded scales uses the sumset decomposition, and the argument for unbounded orders uses stabilization.
+The construction determines one disconnected Buchweitz set. It does not by itself characterize which prescribed finite sets can occur (Question 4.3 of [1]); see [4] for a contemporaneous written proof of the general realization result. The four small summands also do not establish the least genus at which a disconnected Buchweitz set occurs. The search varied a restricted pattern, and smaller semigroups could have different gap configurations. The independent calculation at finitely many scales is a check on the implementation. The argument for unbounded scales uses the sumset decomposition, and the argument for unbounded orders uses stabilization.
 
 ## Contributions
 
@@ -99,3 +101,5 @@ At Zhiyu Chen’s request, GPT selected and solved the Buchweitz-set problem stu
 
 1. S. Eliahou, J. I. García-García, D. Marín-Aragón and A. Vigneron-Tenorio. The Buchweitz Set of a Numerical Semigroup. *Bulletin of the Brazilian Mathematical Society, New Series* **54**, article 4 (2023). [Publisher’s version](https://doi.org/10.1007/s00574-022-00322-8)
 2. D. Marín-Aragón, with S. Eliahou, J. I. García-García and A. Vigneron-Tenorio. *Studying the Buchweitz Set of Numerical Semigroups*. International Meeting on Numerical Semigroups, Jerez, July 2024, slide 19. [Author’s slides](https://imns2024.uca.es/wp-content/uploads/2024/07/Marin_Aragon_Jerez_24.pdf#page=19)
+3. The Omega Institute, *trureturing*, public discussion of explicit noninterval Buchweitz sets (December 1, 2026). [Example $\{2,6\}$](https://github.com/the-omega-institute/trureturing/issues/36960#issuecomment-7297256522); [example $\{2,4\}$](https://github.com/the-omega-institute/trureturing/issues/36960#issuecomment-7297374786).
+4. The Omega Institute, *trureturing*, “Buchweitz universal realization,” written proof and accompanying dossier (December 1, 2026). [Pull request #37248](https://github.com/the-omega-institute/trureturing/pull/37248); [written proof](https://the-omega-institute.github.io/trureturing-mdbook/Problems/eliahou-et-al-buchweitz-universal-realization.html).
