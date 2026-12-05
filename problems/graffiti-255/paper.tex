@@ -1,0 +1,224 @@
+% !TeX program = pdflatex
+% Based on the journal's DML-Template.tex, downloaded 19 November 2026.
+% https://www.dmlett.com/archive/DML-Template.zip
+% Author, affiliation, correspondence and publication-history fields are
+% intentionally empty in this working manuscript.
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.1cm]{geometry}
+\usepackage{amsmath,amsthm,amsfonts,amssymb,amscd,cite,graphicx}
+\usepackage{titlesec}
+\titleformat{\section}
+{\normalfont\fontsize{12}{15}\bfseries}{\thesection}{1em.}{}
+\usepackage[labelfont=bf]{caption}
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{conjecture}{Conjecture}[section]
+\newtheorem{corollary}{Corollary}[section]
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{definition}{Definition}[section]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{remark}{Remark}[section]
+\newtheorem{example}{Example}[section]
+\newtheorem{counterexample}{Counter Example}[section]
+\newtheorem{observation}{Observation}[section]
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+\allowdisplaybreaks[4]
+\let\oldbibliography\thebibliography
+\renewcommand{\thebibliography}[1]{%
+  \oldbibliography{#1}%
+  \setlength{\itemsep}{-2pt}%
+}
+\baselineskip=1.20in
+\usepackage{booktabs,tikz,url}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={The sharp coefficient in a total domination conjecture of Graffiti.pc},
+  pdfauthor={},pdfsubject={Total domination, graph centers and maximum ev-degree},
+  pdfkeywords={total domination, graph center, edge neighborhood, ev-degree, rook graph},
+  pdflang={en-US}}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\urlstyle{same}
+
+% A membership diagram, with columns along the x-axis and rows downwards.
+\newcommand{\neighborhoodpanel}[2]{%
+  \begin{tikzpicture}[x=6.5mm,y=-6.5mm,line cap=round]
+    \draw[black!55,densely dashed,line width=.35pt] (.54,2.5)--(4.46,2.5);
+    \draw[black!65,line width=.5pt] (5.5,1)--(5.5,4);
+    \foreach \i in {1,...,4}{
+      \node[font=\scriptsize] at (\i,.45) {\(\i\)};
+      \node[font=\scriptsize] at (.45,\i) {\(\i\)};
+      \foreach \j in {1,...,4}
+        \draw[fill=white,line width=.55pt] (\i,\j) circle[radius=2.1pt];
+    }
+    \foreach \name/\y in {a_1/1,z/2.5,a_2/4}{
+      \draw[fill=white,line width=.55pt] (5.5,\y) circle[radius=2.1pt];
+      \node[right=2.4pt,font=\small] at (5.5,\y) {\(\name\)};
+    }
+    \foreach \x/\y in {#1} \fill (\x,\y) circle[radius=2.1pt];
+    \foreach \x/\y in {#2} \draw[line width=.55pt] (\x,\y) circle[radius=3.85pt];
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\baselineskip=0.20in
+\noindent\makebox[\textwidth]{%
+\hglue-15pt
+\begin{minipage}{0.6cm}\vskip9pt\end{minipage}\vspace{-\parskip}
+\begin{minipage}[t]{6cm}
+\footnotesize{{\bf Discrete Mathematics Letters}\\ \underline{www.dmlett.com}}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{6.5cm}
+\raggedleft\normalsize{\it Anonymous manuscript}
+\end{minipage}}
+\vskip36pt
+
+\noindent{\large\bf The sharp coefficient in a total domination conjecture of Graffiti.pc}\par
+\setcounter{page}{1}\thispagestyle{empty}
+\baselineskip=0.20in
+\normalsize
+\begin{abstract}
+\noindent
+Graffiti.pc Conjecture 255 proposes a lower bound for the total domination number of a graph in terms of the size of its center and its largest edge neighborhood. We prove that the sharp coefficient in this bound is one. The inequality is strict for every finite connected graph of order at least two, yet a family of self-centered graphs of diameter two approaches equality. We determine the total domination number and the size of each type of edge neighborhood in the family. Its first member has 19 vertices and disproves the proposed coefficient two. The proof has been formalized in Lean~4.
+\\[2mm]
+{\bf Keywords:} total domination, graph center, edge neighborhood, ev-degree, rook graph.\\[2mm]
+{\bf 2020 Mathematics Subject Classification:} 05C69, 05C12.
+\end{abstract}
+\baselineskip=0.20in
+
+\section{Introduction}
+Let \(G\) be a finite simple connected graph of order \(n\ge2\). Its center \(C(G)\) consists of the vertices of minimum eccentricity, where the eccentricity of \(v\) is the maximum distance from \(v\) to a vertex of \(G\).
+Write \(N(v)\) for the open neighborhood of \(v\). A set \(D\subseteq V(G)\) is a total dominating set if
+\(\bigcup_{v\in D}N(v)=V(G)\). Its minimum cardinality is the total domination number \(\gamma_t(G)\)~\cite{cockayne}.
+For an edge \(uv\), set \(N(uv)=N(u)\cup N(v)\) and define
+\[
+ M(G)=\max_{uv\in E(G)} |N(uv)|.
+\]
+Both endpoints belong to \(N(uv)\). Thus \(M(G)\) is also the maximum \emph{ev-degree} in the terminology of Chellali et al.~\cite{chellali}.
+
+Conjecture 255 in DeLaVi\~na's \emph{Written on the Wall II}, announced on 23 February 2007, asserts that
+\begin{equation}\label{eq:original}
+   \gamma_t(G)M(G)\ \ge\ 2|C(G)|.
+\end{equation}
+The catalogue still listed this conjecture as open in its 5 November 2026 update~\cite[p.~148]{wall}.
+The factor two does hold if some minimum total dominating set induces a graph with a perfect matching. Indeed, the edge neighborhoods of the \(\gamma_t(G)/2\) matched edges cover \(V(G)\).
+We determine the coefficient that works without this matching hypothesis.
+
+\begin{theorem}\label{thm:sharp}
+For every finite simple connected graph \(G\) of order at least two,
+\(\gamma_t(G)M(G)>|C(G)|\).
+For every real number \(c>1\), there is a graph \(H\) in which every vertex has eccentricity two and
+\(\gamma_t(H)M(H)<c|C(H)|\).
+Consequently the infimum of \(\gamma_t(G)M(G)/|C(G)|\) is one, both over all such connected graphs and over the self-centered graphs of diameter two.
+\end{theorem}
+
+The universal inequality follows from the standard covering bound
+\(n\le\gamma_t(G)\Delta(G)\)~\cite[Theorem~2.11]{henning}, where \(\Delta(G)\) is the maximum degree. For completeness, each vertex of a minimum total dominating set covers at most \(\Delta(G)\) vertices. If \(x\) has degree \(\Delta(G)\) and \(y\) is a neighbor of \(x\), then \(N(xy)\) contains \(N(x)\) and also \(x\). Hence \(M(G)\ge\Delta(G)+1\), and
+\begin{equation}\label{eq:lower}
+   |C(G)|\le n\le\gamma_t(G)\Delta(G)<\gamma_t(G)M(G).
+\end{equation}
+The remaining issue is sharpness. Diameter-two estimates for \(\gamma_t(G)\) in terms of order were obtained in~\cite{diameter}. To approach equality in~\eqref{eq:lower}, the three inequalities must be nearly tight on the same graphs. The family below has \(C(G)=V(G)\) and \(\gamma_t(G)=\lceil n/\Delta(G)\rceil\), while \(M(G)/\Delta(G)\) tends to one.
+
+\clearpage
+\section{A family of augmented rook graphs}
+Fix \(k\ge2\) and put \(s=k^2\). Start from the \(2k\)-by-\(s\) rook graph on the squares \(v_{ij}\), with two distinct squares adjacent whenever they have a common row or column. Partition the rows into blocks
+\(B_g=\{2g-1,2g\}\) for \(1\le g\le k\). For each \(g\) add a vertex \(a_g\) adjacent to all \(2s\) squares in rows \(B_g\). Finally add a vertex \(z\) adjacent to \(a_1,\ldots,a_k\). These are all the edges of the graph \(H_k\).
+
+\begin{proposition}\label{prop:family}
+Every vertex of \(H_k\) has eccentricity two. Its parameters are
+\[
+ |C(H_k)|=2ks+k+1,\qquad \gamma_t(H_k)=k+1,\qquad M(H_k)=2s+2k .
+\]
+\end{proposition}
+
+\begin{proof}
+Two squares in different rows and columns have a common neighbor at a row-column intersection. A square outside \(B_g\) reaches \(a_g\) through a square of its column in \(B_g\). Any two block vertices share the neighbor \(z\), and every square reaches \(z\) through its block vertex. All distances are therefore at most two. The degrees of a square, a block vertex and \(z\) are, respectively, \(s+2k-1,\ 2s+1\) and \(k\). Since \(s=k^2\) and \(k\ge2\), the largest degree is \(2s+1\), smaller than \(|V(H_k)|-1\). Each vertex has a nonneighbor, so every eccentricity is two and \(C(H_k)=V(H_k)\).
+
+The \(k\) block vertices together with \(z\) totally dominate \(H_k\). Conversely, \(k\) vertices can cover at most \(k(2s+1)\) vertices by their open neighborhoods. The graph has \(k(2s+1)+1\) vertices, giving \(\gamma_t(H_k)=k+1\).
+
+Table~\ref{tab:edges} gives the edge-neighborhood sizes. For a horizontal edge the squares covered are its entire row and the other \(2k-1\) squares in each of its two columns. A vertical edge covers its column and the other \(s-1\) squares in each of its two rows. Its endpoints have one or two distinct block vertices according as the rows lie in the same or different blocks.
+
+\begin{center}
+\captionsetup{type=table,hypcap=false}
+\caption{Edge neighborhoods in \(H_k\), where \(s=k^2\).}
+\label{tab:edges}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Edge \(e\) & Squares in \(N(e)\) & Other vertices in \(N(e)\) & \(|N(e)|\)\\
+\midrule
+Two squares in one row                         & \(s+4k-2\)  & \(1\)   & \(s+4k-1\)\\
+One column, same row block                     & \(2s+2k-2\) & \(1\)   & \(2s+2k-1\)\\
+One column, different row blocks               & \(2s+2k-2\) & \(2\)   & \(2s+2k\)\\
+\(a_gv_{ij}\), \(i\in B_g\)                    & \(2s+2k-2\) & \(2\)   & \(2s+2k\)\\
+\(a_gz\)                                       & \(2s\)      & \(k+1\) & \(2s+k+1\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For \(a_gv_{ij}\), take all \(2s\) squares of the block, the other \(2k-2\) squares of column \(j\), and \(a_g,z\). For \(a_gz\), take the \(2s\) squares of the block, all \(k\) block vertices, and \(z\). Finally, \(s=k^2\ge2k-1\), so no entry in the last column exceeds \(2s+2k\), and every block-to-square edge attains it.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:sharp}]
+Inequality~\eqref{eq:lower} gives the strict lower bound. Proposition~\ref{prop:family} gives
+\begin{equation}\label{eq:ratio}
+ \frac{\gamma_t(H_k)M(H_k)}{|C(H_k)|}
+ =\frac{(k+1)(2k^2+2k)}{2k^3+k+1}
+ =1+\frac{4k^2+k-1}{2k^3+k+1}\longrightarrow 1 .
+\end{equation}
+For an explicit estimate, the excess over one in~\eqref{eq:ratio} is less than \(3/k\) for \(k\ge2\), since its numerator is less than \(6k^2\) and its denominator exceeds \(2k^3\). For \(c>1\), any \(k\ge2\) with \(k>3/(c-1)\) therefore gives a ratio less than \(c\). Every \(H_k\) is self-centered of diameter two.
+\end{proof}
+
+In particular, the additive deficit in~\eqref{eq:original} is
+\(2|C(H_k)|-\gamma_t(H_k)M(H_k)=2k^2(k-2)+2\), which is unbounded.
+
+\clearpage
+\section{The 19-vertex counterexample and formal verification}
+For \(k=2\) the board is \(4\)-by-\(4\). The top two rows attach to \(a_1\), the bottom two to \(a_2\), and \(a_1,z,a_2\) induce a path. In this graph, 34 edge neighborhoods have size 11 and 32 have size 12. Indeed, the five rows of Table~\ref{tab:edges} account for \(24,8,16,16,2\) edges, respectively. Thus the two sides of~\eqref{eq:original} are \(3\cdot12=36\) and \(2\cdot19=38\).
+
+\begin{figure}[ht]
+\centering
+\begin{tabular}{@{}c@{\hspace{19mm}}c@{}}
+ \neighborhoodpanel{1/1,2/1,3/1,4/1,1/2,2/2,1/3,2/3,1/4,2/4,5.5/1}{1/1,2/1}
+ &\neighborhoodpanel{1/1,2/1,3/1,4/1,1/2,2/2,3/2,4/2,1/3,1/4,5.5/1,5.5/2.5}{1/1,5.5/1}\\
+ (a) \(e=v_{11}v_{12}\) & (b) \(e=a_1v_{11}\)
+\end{tabular}
+\caption{Two edge neighborhoods in \(H_2\). Filled points belong to \(N(e)\), rings mark the endpoints, and the dashed line separates the row blocks.}
+\label{fig:board}
+\end{figure}
+
+Two nearby entries in the catalogue already had counterexamples in 2009~\cite[pp.~147--149]{wall}. No.~254 uses \(|N(C(G))|\) in its numerator. No.~257 uses the size of a set defined by even distances, and its example consists of two stars with their centers joined by a path of length two. With eight leaves on each side, the latter tree is a spanning subgraph of \(H_2\). The rook edges turn all 19 vertices into centers.
+
+\paragraph{Formal verification.}
+The accompanying formalization uses Lean~4~\cite{lean}. It proves the covering inequality, all five entries of Table~\ref{tab:edges}, the vertex degrees and the exact total domination number. It also verifies that \(H_2\) and the original 19-vertex graph have identical adjacency on every pair of labels. For each rational \(r>1\) with denominator \(b\), every \(k\ge4b+2\) gives a ratio below \(r\). The module \texttt{SharpConstant.lean} passes to arbitrary real coefficients using Dedekind lower cuts of the signed rationals. Both optimality statements in Theorem~\ref{thm:sharp} were replayed from a fresh kernel environment with Lean~4.33.1.
+
+\section*{Acknowledgment}
+OpenAI Codex was used to construct the examples, develop the proofs, write the Lean formalization and prepare the manuscript.
+
+\footnotesize
+\begin{thebibliography}{00}
+\bibitem{chellali}
+M. Chellali, T. W. Haynes, S. T. Hedetniemi, T. M. Lewis,
+On ve-degrees and ev-degrees in graphs, {\it Discrete Math.} {\bf 340} (2017) 31--38.
+\href{https://doi.org/10.1016/j.disc.2016.07.008}{doi:10.1016/j.disc.2016.07.008}.
+\bibitem{cockayne}
+E. J. Cockayne, R. M. Dawes, S. T. Hedetniemi, Total domination in graphs,
+{\it Networks} {\bf 10} (1980) 211--219.
+\href{https://doi.org/10.1002/net.3230100304}{doi:10.1002/net.3230100304}.
+\bibitem{wall}
+E. DeLaVi\~na, {\it Written on the Wall II: Conjectures of Graffiti.pc},
+University of Houston--Downtown, version of 5 November 2026, pp.~147--149.
+\url{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf}.
+\bibitem{lean}
+L. de Moura, S. Ullrich, The Lean 4 theorem prover and programming language,
+In: A. Platzer, G. Sutcliffe (Eds.), {\it Automated Deduction -- CADE 28}, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp.~625--635.
+\href{https://doi.org/10.1007/978-3-030-79876-5_37}{doi:10.1007/978-3-030-79876-5\_37}.
+\bibitem{diameter}
+W. J. Desormeaux, T. W. Haynes, M. A. Henning, A. Yeo, Total domination in graphs with diameter 2,
+{\it J. Graph Theory} {\bf 75} (2014) 91--103.
+\href{https://doi.org/10.1002/jgt.21725}{doi:10.1002/jgt.21725}.
+\bibitem{henning}
+M. A. Henning, A. Yeo, {\it Total Domination in Graphs}, Springer, New York, 2013.
+\href{https://doi.org/10.1007/978-1-4614-6525-6}{doi:10.1007/978-1-4614-6525-6}.
+\end{thebibliography}
+\end{document}

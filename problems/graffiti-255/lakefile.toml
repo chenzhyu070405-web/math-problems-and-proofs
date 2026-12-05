@@ -1,0 +1,11 @@
+name = "graffiti-center-bound"
+version = "1.0.0"
+defaultTargets = ["SharpConstant"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "SharpConstant"
+roots = ["Graffiti255", "FiniteBounds", "RookFamily", "SharpConstant"]

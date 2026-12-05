@@ -1,0 +1,55 @@
+Graffiti.pc 第 255 号猜想的最佳系数　文献查新记录
+检索日期　2026 年 11 月 19 日
+
+所问命题
+对二阶以上有限简单连通图，M 是边 uv 的开邻域并 N(u)∪N(v) 的最大基数，C 是中心顶点集。
+要核查的是 γ_t M / |C| 的下确界等于 1，且把图限制为所有顶点离心率均为 2 时，下确界仍为 1。
+
+查新结论
+系数 1 的有效性直接来自经典不等式 n ≤ γ_t Δ。最大度顶点的一条关联边还覆盖该顶点自身，
+因而 M ≥ Δ+1，每一张有限图都满足严格不等式。文稿将这部分归于标准覆盖计数。
+在下列书目检索、公开目录及施引记录中，未发现已经给出上述下确界、同一图族或两者等价结论的公开证明。
+此次查新的范围是列出的索引、题名、可取得的摘要、相关论文及原始目录。
+未被索引的材料、私人通信，或旧文献中未明确陈述而可另行推导的结论，仍可能影响发现优先权。
+
+检索过程
+1. 阅读 DeLaViña 目录的版本日期及第 147–149 页。第 255 条仍标为 open。第 254 条的分子是 |N(C)|。
+   第 257 条的分子是另一组由偶距离定义的顶点数。2009 年第 257 条的双星构造在两侧各有八个叶子时，
+   是本稿 19 阶图的一个生成子图；加入车图边后，所有 19 个顶点都成为中心。
+2. 以 “Graffiti.pc Conjecture 255”、 “Written on the Wall II 255”、 “total domination”、
+   “graph center / self-centered / diameter two”、 “maximum edge neighborhood”、 “maximum ev-degree”、
+   “edge-vertex degree” 及 “sharp coefficient / lower bound” 等作交叉检索。
+   英式拼写 neighbourhood 和 centred 也用于网页或摘要筛查。
+3. 以四条专题查询向 Crossref 和 OpenAlex 分别取每组前 15 条结果。Crossref 返回 60 条，
+   OpenAlex 返回 45 条。arXiv 的两条结构化查询共返回 1 条。合计 106 条记录，
+   按题名忽略大小写去重后为 97 个不同题名。这些是筛查的题名数，未将不相关结果计作全文审阅。
+4. 在 Semantic Scholar 以 Chellali 等的 ev-degree 论文为种子向前检索，接口返回 86 条施引记录，
+   逐题检查为 84 个不同题名。相关候选多讨论点对边的支配、双重点边支配或度数指标。
+   OpenAlex 的附加批量施引接口返回授权限制，前向记录取自 Semantic Scholar。
+5. 完整关键词、查询地址、每次返回的题名与标识符保存在源码包的 research/search-records.json。
+   索引题名筛查之外，对照了下面最接近的出版物和原始资料。
+
+原始资料和结论边界
+• E. DeLaViña, Written on the Wall II, version of 5 November 2026, pp. 147–149.
+  这是猜想的原始表述和相邻条目的状态记录，属目录维护者在该版本掌握的状态。
+  https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=148
+• M. A. Henning and A. Yeo, Total Domination in Graphs, 2013, Chapter 2, Theorem 2.11.
+  n/Δ 是全支配数的标准下界。它给出本稿不等式的一侧。要得到最佳性，还需同时控制 M、中心大小和全支配数。
+  https://doi.org/10.1007/978-1-4614-6525-6_2
+• M. Chellali et al., On ve-degrees and ev-degrees in graphs, Discrete Mathematics 340 (2017), 31–38.
+  该文中的 ev-degree 是单条边覆盖的顶点数。对相邻端点，开邻域并等于闭邻域并，因此其最大值正是本题的 M。
+  https://doi.org/10.1016/j.disc.2016.07.008
+• W. J. Desormeaux et al., Total Domination in Graphs with Diameter 2, Journal of Graph Theory 75 (2014), 91–103.
+  该文以图的阶为自变量研究直径二图中全支配数能有多大。其最优上界和本稿含最大边邻域的下确界是不同的问题。
+  https://doi.org/10.1002/jgt.21725
+• A. Dubickas, Graphs with Diameter 2 and Large Total Domination Number.
+  摘要给出了以阶数为自变量的渐近上下界，研究对象为直径二图中全支配数能有多大。
+  https://doi.org/10.1007/s00373-020-02245-x
+• 3-tuple total domination number of rook's graphs. 讨论普通车图上的三重全支配。
+  本稿是在增广车图上使用一次全支配，并对参数 M 同时作精确计数。
+  https://arxiv.org/abs/1807.08104
+• Settling the total domination-annihilation conjecture for graphs with minimum degree two.
+  arXiv 中包含 “Graffiti.pc” 和 “total domination” 的结构化检索命中此文。
+  所涉另一条猜想的量为 annihilation number。
+  https://arxiv.org/abs/2609.10795
+

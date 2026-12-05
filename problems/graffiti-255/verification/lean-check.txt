@@ -1,0 +1,68 @@
+lake env lean --version
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+lake build
+ℹ [2/6] Built Graffiti255 (2.6s)
+info: Graffiti255.lean:185:0: Graffiti255.conjecture255_false : ¬Conjecture255
+✔ [3/6] Built FiniteBounds (606ms)
+✔ [4/6] Built RookFamily (1.4s)
+✔ [5/6] Built SharpConstant (1.9s)
+Build completed successfully (6 jobs).
+lake env lean -DautoImplicit=false -DwarningAsError=true Audit.lean
+Graffiti255.Graph.coefficient_one {n : Nat} (G : Graffiti255.Graph n) {t m : Nat} (ht : G.IsTotalDominationNumber t)
+  (hm : G.IsMaxEdgeNeighborhood m) : G.centerCount ≤ t * m
+Graffiti255.Rook.vertex_degree {k : Nat} (x : Fin (Graffiti255.Rook.order k)) :
+  (Graffiti255.Rook.graph k).degree x = Graffiti255.Rook.degreeFormula (Graffiti255.Rook.coords x)
+Graffiti255.Rook.edge_neighborhood_size {k : Nat} {x y : Fin (Graffiti255.Rook.order k)}
+  (e : (Graffiti255.Rook.graph k).edge x y = true) :
+  (Graffiti255.Rook.graph k).edgeNeighborhoodSize x y =
+    Graffiti255.Rook.edgeSizeFormula (Graffiti255.Rook.coords x) (Graffiti255.Rook.coords y)
+Graffiti255.Rook.total_domination_number {k : Nat} (hk : 2 ≤ k) :
+  (Graffiti255.Rook.graph k).IsTotalDominationNumber (k + 1)
+Graffiti255.Rook.max_edge_neighborhood {k : Nat} (hk : 2 ≤ k) :
+  (Graffiti255.Rook.graph k).IsMaxEdgeNeighborhood (2 * (k * k) + 2 * k)
+Graffiti255.Sharp.every_graph_has_ratio {n : Nat} (G : Graffiti255.Graph n) (hn : 2 ≤ n) (hc : G.Connected) :
+  ∃ t m, G.IsTotalDominationNumber t ∧ G.IsMaxEdgeNeighborhood m ∧ 1 < Graffiti255.Sharp.ratio G t m
+Graffiti255.Sharp.strict_approximants (r : Rat) (hr : 1 < r) :
+  ∃ n G t m,
+    2 ≤ n ∧
+      G.Connected ∧
+        Graffiti255.Sharp.AllEccentricityTwo G ∧
+          G.centerCount = n ∧
+            G.IsTotalDominationNumber t ∧ G.IsMaxEdgeNeighborhood m ∧ Graffiti255.Sharp.ratio G t m < r
+Graffiti255.Sharp.rook_tends_to_one (ε : Rat) (hε : 0 < ε) :
+  ∃ K,
+    ∀ (k : Nat),
+      K ≤ k →
+        1 < Graffiti255.Sharp.ratio (Graffiti255.Rook.graph k) (k + 1) (2 * (k * k) + 2 * k) ∧
+          Graffiti255.Sharp.ratio (Graffiti255.Rook.graph k) (k + 1) (2 * (k * k) + 2 * k) < 1 + ε
+Graffiti255.Sharp.coefficient_two_deficit {k : Nat} (hk : 2 ≤ k) :
+  2 * (Graffiti255.Rook.graph k).centerCount = (k + 1) * (2 * (k * k) + 2 * k) + (2 * (k * k) * (k - 2) + 2)
+Graffiti255.Sharp.exact_excess (k : Nat) :
+  (k + 1) * (2 * (k * k) + 2 * k) + 1 = Graffiti255.Rook.order k + (4 * (k * k) + k)
+Graffiti255.Sharp.quantitative_excess {k : Nat} (hk : 2 ≤ k) :
+  k * ((k + 1) * (2 * (k * k) + 2 * k)) < (k + 3) * Graffiti255.Rook.order k
+Graffiti255.Sharp.same_nineteen_edges (x y : Fin 19) : Graffiti255.Sharp.rook19.edge x y = Graffiti255.witness.edge x y
+Graffiti255.Sharp.nineteen_edge_counts :
+  Graffiti255.Sharp.nineteenEdges.length = 66 ∧
+    Graffiti255.Sharp.nineteenCount 11 = 34 ∧ Graffiti255.Sharp.nineteenCount 12 = 32
+Graffiti255.Sharp.sharp_constant_one (c : Graffiti255.Sharp.RealCut) :
+  Graffiti255.Sharp.AdmissibleOn (fun {n} x => True) c ↔ c ≤ Graffiti255.Sharp.RealCut.ofRat 1
+Graffiti255.Sharp.sharp_constant_one_diameter_two (c : Graffiti255.Sharp.RealCut) :
+  Graffiti255.Sharp.AdmissibleOn (fun {n} => Graffiti255.Sharp.AllEccentricityTwo) c ↔
+    c ≤ Graffiti255.Sharp.RealCut.ofRat 1
+Graffiti255.Sharp.real_counterexample (c : Graffiti255.Sharp.RealCut) (above : c.below 1) :
+  ∃ k, 2 ≤ k ∧ c.below (Graffiti255.Sharp.ratio (Graffiti255.Rook.graph k) (k + 1) (2 * (k * k) + 2 * k))
+'Graffiti255.Sharp.sharp_constant_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Sharp.sharp_constant_one_diameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Sharp.real_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Sharp.strict_approximants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Sharp.rook_tends_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Sharp.coefficient_two_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Rook.edge_neighborhood_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Rook.vertex_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graffiti255.Sharp.same_nineteen_edges' depends on axioms: [propext, Quot.sound]
+'Graffiti255.Sharp.nineteen_edge_counts' does not depend on any axioms
+'Graffiti255.conjecture255_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env leanchecker --fresh --verbose SharpConstant
+replaying SharpConstant with --fresh
+Build, axiom audit and fresh kernel replay passed.

@@ -1,0 +1,1028 @@
+{
+  "checked_on": "2026-11-19",
+  "ranking_limit": 15,
+  "scoped_sources": {
+    "crossref": [
+      {
+        "query": "Graffiti.pc total domination graph centers edge neighborhoods conjecture 255",
+        "url": "https://api.crossref.org/works?query.bibliographic=Graffiti.pc+total+domination+graph+centers+edge+neighborhoods+conjecture+255&rows=15&select=DOI%2Ctitle",
+        "total": 10728,
+        "screened": [
+          {
+            "title": "Roman Edge Semi-Total Block Domination of a Graph,",
+            "id": "10.28924/apjm/5-2-139-150"
+          },
+          {
+            "title": "Signed total Roman edge domination in graphs",
+            "id": "10.7151/dmgt.1984"
+          },
+          {
+            "title": "A characterization of locating-total domination edge critical graphs",
+            "id": "10.7151/dmgt.1538"
+          },
+          {
+            "title": "On a conjecture involving a bound for the total restrained domination number of a graph",
+            "id": "10.1016/j.dam.2018.11.019"
+          },
+          {
+            "title": "The Total Edge Geodetic Global Domination number of a Graph",
+            "id": "10.63680/ijsate0625019.08"
+          },
+          {
+            "title": "On a conjecture about edge irregular total labelings",
+            "id": "10.1002/jgt.20287"
+          },
+          {
+            "title": "Domination, total domination, and component domination",
+            "id": "10.7151/dmgt.2641"
+          },
+          {
+            "title": "Edge Domination in Euler Totient Cayley Graph",
+            "id": "10.70729/j2013455"
+          },
+          {
+            "title": "Total edge domination polynomial of spider graph",
+            "id": "10.1063/5.0108458"
+          },
+          {
+            "title": "Total domination versus paired domination",
+            "id": "10.7151/dmgt.1614"
+          },
+          {
+            "title": "Dual-server total domination and total dual-server domination",
+            "id": "10.7151/dmgt.2635"
+          },
+          {
+            "title": "Total Domination Edge Critical Graphs with Maximum Diameter",
+            "id": "10.7151/dmgt.1143"
+          },
+          {
+            "title": "Independent transversal total domination versus total domination in trees",
+            "id": "10.7151/dmgt.2200"
+          },
+          {
+            "title": "Total Domination and Graph Products",
+            "id": "10.1007/978-1-4614-6525-6_12"
+          },
+          {
+            "title": "Trees with restrained domination and total restrained domination numbers",
+            "id": "10.7151/dmgt.1346"
+          }
+        ]
+      },
+      {
+        "query": "total domination number maximum edge-vertex degree center self-centered graph sharp bound",
+        "url": "https://api.crossref.org/works?query.bibliographic=total+domination+number+maximum+edge-vertex+degree+center+self-centered+graph+sharp+bound&rows=15&select=DOI%2Ctitle",
+        "total": 62030,
+        "screened": [
+          {
+            "title": "A lower bound on the total vertex-edge domination number of a tree",
+            "id": "10.1142/s1793830920500913"
+          },
+          {
+            "title": "On trees with total domination number equal to edge-vertex domination number plus one",
+            "id": "10.1007/s12044-016-0267-6"
+          },
+          {
+            "title": "On Total Vertex-Edge Domination",
+            "id": "10.20944/preprints201807.0195.v1"
+          },
+          {
+            "title": "An improved upper bound of edge–vertex domination number of a tree",
+            "id": "10.1016/j.ipl.2018.01.012"
+          },
+          {
+            "title": "Relationships between total domination, order, size, and maximum degree of graphs",
+            "id": "10.1002/jgt.20240"
+          },
+          {
+            "title": "A sharp edge bound on the interval number of a graph",
+            "id": "10.1002/(sici)1097-0118(199910)32:2<153::aid-jgt5>3.3.co;2-g"
+          },
+          {
+            "title": "Vertex-connectivity, chromatic number, domination number, maximum degree and Laplacian eigenvalue distribution",
+            "id": "10.1016/j.laa.2020.08.011"
+          },
+          {
+            "title": "Influence of the Edge Removal, Edge Addition and Edge Subdivision on the Double Vertex–Edge Domination Number of a Graph",
+            "id": "10.1007/s40009-018-0689-z"
+          },
+          {
+            "title": "Effect of predomination and vertex removal on the game total domination number of a graph",
+            "id": "10.1016/j.dam.2018.09.011"
+          },
+          {
+            "title": "A sharp edge bound on the interval number of a graph",
+            "id": "10.1002/(sici)1097-0118(199910)32:2<153::aid-jgt5>3.0.co;2-p"
+          },
+          {
+            "title": "Total Vertex-Edge Domination Number of Some Graphs",
+            "id": "10.26713/cma.v16i4.3332"
+          },
+          {
+            "title": "The Total Edge Geodetic Global Domination number of a Graph",
+            "id": "10.63680/ijsate0625019.08"
+          },
+          {
+            "title": "Graphs with Large Vertex–Edge Roman {2}-Domination Number",
+            "id": "10.3390/math14203819"
+          },
+          {
+            "title": "Dominating vertex covers:  the vertex-edge domination  problem",
+            "id": "10.7151/dmgt.2175"
+          },
+          {
+            "title": "Trees with vertex-edge Roman Domination number twice the domination number minus one",
+            "id": "10.22199/issn.0717-6279-2020-06-0084"
+          }
+        ]
+      },
+      {
+        "query": "total domination number maximum ev-degree graph center",
+        "url": "https://api.crossref.org/works?query.bibliographic=total+domination+number+maximum+ev-degree+graph+center&rows=15&select=DOI%2Ctitle",
+        "total": 2005133,
+        "screened": [
+          {
+            "title": "Relationships between total domination, order, size, and maximum degree of graphs",
+            "id": "10.1002/jgt.20240"
+          },
+          {
+            "title": "Total chromatic number of planar graphs with maximum degree ten",
+            "id": "10.1002/jgt.20195"
+          },
+          {
+            "title": "Bounds on the locating-domination number and differentiating-total  domination number in trees",
+            "id": "10.7151/dmgt.2012"
+          },
+          {
+            "title": "The maximum number of triangles in a graph of given maximum degree",
+            "id": "10.19086/aic.16788"
+          },
+          {
+            "title": "Total domination and total domination subdivision number of a graph and its complement",
+            "id": "10.1016/j.disc.2007.07.088"
+          },
+          {
+            "title": "Domination number of graphs with minimum degree five",
+            "id": "10.7151/dmgt.2339"
+          },
+          {
+            "title": "Characterization of Graphs with Maximum Degree and Tree Dom Strong Domination Number",
+            "id": "10.31838/ijpr/2020.12.03.114"
+          },
+          {
+            "title": "Characterization of Graphs with Maximum Degree and Tree Dom Strong Domination Number",
+            "id": "10.31838/ijpr/2020.12.03.286"
+          },
+          {
+            "title": "A Static Index Number and Out Degree (In Degree) Domination Number of Total Directed Graphs",
+            "id": "10.13189/ms.2025.130612"
+          },
+          {
+            "title": "Graphs with large total domination number",
+            "id": "10.1002/1097-0118(200009)35:1<21::aid-jgt3>3.0.co;2-f"
+          },
+          {
+            "title": "On the total domination number  of total graphs",
+            "id": "10.7151/dmgt.2478"
+          },
+          {
+            "title": "3-tuple total domination number of rook's graphs",
+            "id": "10.7151/dmgt.2242"
+          },
+          {
+            "title": "A Gallai-type equality for the total domination number of a graph",
+            "id": "10.7151/dmgt.1251"
+          },
+          {
+            "title": "On the total k-domination number of graphs",
+            "id": "10.7151/dmgt.1616"
+          },
+          {
+            "title": "The Maximum Number of Complete Subgraphs of Fixed Size in a Graph with Given Maximum Degree",
+            "id": "10.1002/jgt.22016"
+          }
+        ]
+      },
+      {
+        "query": "total domination diameter two self-centered graphs order maximum degree bound",
+        "url": "https://api.crossref.org/works?query.bibliographic=total+domination+diameter+two+self-centered+graphs+order+maximum+degree+bound&rows=15&select=DOI%2Ctitle",
+        "total": 85790,
+        "screened": [
+          {
+            "title": "Total Domination in Graphs with Diameter Two",
+            "id": "10.1007/978-1-4614-6525-6_14"
+          },
+          {
+            "title": "Relationships between total domination, order, size, and maximum degree of graphs",
+            "id": "10.1002/jgt.20240"
+          },
+          {
+            "title": "Cayley graphs of diameter two and any degree with order half of the Moore bound",
+            "id": "10.1016/j.dam.2014.04.005"
+          },
+          {
+            "title": "Cayley graphs of diameter two with order greater than 0.684 of the Moore bound for any degree",
+            "id": "10.1016/j.ejc.2016.04.008"
+          },
+          {
+            "title": "The maximum diameter of total domination edge-critical graphs",
+            "id": "10.1016/j.disc.2011.09.032"
+          },
+          {
+            "title": "Total Domination in Graphs with Diameter 2",
+            "id": "10.1002/jgt.21725"
+          },
+          {
+            "title": "Total domination in planar graphs of diameter two",
+            "id": "10.1016/j.disc.2009.05.027"
+          },
+          {
+            "title": "Total restrained domination in graphs with minimum degree two",
+            "id": "10.1016/j.disc.2007.04.039"
+          },
+          {
+            "title": "Total Domination and Minimum Degree",
+            "id": "10.1007/978-1-4614-6525-6_5"
+          },
+          {
+            "title": "Maximum Order Digraphs for Diameter 2 or Degree 2",
+            "id": "10.1201/9780203719916-18"
+          },
+          {
+            "title": "Largest planar graphs of diameter two and fixed maximum degree",
+            "id": "10.1016/0012-365x(93)90166-q"
+          },
+          {
+            "title": "Total colorings of graphs of order 2n having maximum degree 2n−2",
+            "id": "10.1007/bf02350630"
+          },
+          {
+            "title": "Graphs with Diameter 2 and Large Total Domination Number",
+            "id": "10.1007/s00373-020-02245-x"
+          },
+          {
+            "title": "A new upper bound on the total domination number in graphs with minimum degree six",
+            "id": "10.1016/j.dam.2021.05.033"
+          },
+          {
+            "title": "Roman domination and independent Roman domination on graphs with maximum degree three",
+            "id": "10.1016/j.dam.2024.02.006"
+          }
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "query": "Graffiti.pc total domination graph centers edge neighborhoods conjecture 255",
+        "url": "https://api.openalex.org/works?search=Graffiti.pc+total+domination+graph+centers+edge+neighborhoods+conjecture+255&per_page=15&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year",
+        "total": 0,
+        "screened": []
+      },
+      {
+        "query": "total domination number maximum edge-vertex degree center self-centered graph sharp bound",
+        "url": "https://api.openalex.org/works?search=total+domination+number+maximum+edge-vertex+degree+center+self-centered+graph+sharp+bound&per_page=15&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year",
+        "total": 226,
+        "screened": [
+          {
+            "title": "Domination in token graphs of graphs with domination number two",
+            "id": "https://doi.org/10.48550/arxiv.2611.15124"
+          },
+          {
+            "title": "On the Outer Independent Total Double Roman Domination in Graphs",
+            "id": "https://doi.org/10.1007/s00009-023-02317-1"
+          },
+          {
+            "title": "Friendly Domination in Graph",
+            "id": "https://doi.org/10.29020/nybg.ejpam.v18i4.6326"
+          },
+          {
+            "title": "Hamiltonian cycles through specified edges in bipartite graphs, domination game, and the game of revolutionaries and spies",
+            "id": "https://openalex.org/W75671476"
+          },
+          {
+            "title": "Forcing and domination in graphs",
+            "id": "https://doi.org/10.3934/math.2026802"
+          },
+          {
+            "title": "Maker–Breaker Domination Number",
+            "id": "https://doi.org/10.1007/s40840-019-00757-1"
+          },
+          {
+            "title": "Asymptotics of cover times via Gaussian free fields: Bounded-degree graphs and general trees",
+            "id": "https://doi.org/10.1214/12-aop822"
+          },
+          {
+            "title": "Independent domination in finitely defined classes of graphs: Polynomial algorithms",
+            "id": "https://doi.org/10.1016/j.dam.2013.08.030"
+          },
+          {
+            "title": "On edge-weighted mean eccentricity of graphs",
+            "id": "https://doi.org/10.48550/arxiv.2010.05228"
+          },
+          {
+            "title": "Existence and sharpness of the phase transition for the frog model on transitive graphs",
+            "id": "https://doi.org/10.1007/s00440-026-01517-6"
+          },
+          {
+            "title": "Independent Domination in Complementary Prisms.",
+            "id": "https://openalex.org/W352495130"
+          },
+          {
+            "title": "Stochastic Completeness of Graphs: Bounded Laplacians, Intrinsic Metrics, Volume Growth and Curvature",
+            "id": "https://doi.org/10.1007/s00041-021-09821-6"
+          },
+          {
+            "title": "Well-ve-Dominated Graphs",
+            "id": "https://doi.org/10.2139/ssrn.7606744"
+          },
+          {
+            "title": "Sharp detection and triangle likelihood limits for quadratic spherical kernel graphs",
+            "id": "https://doi.org/10.48550/arxiv.2610.24759"
+          },
+          {
+            "title": "Hub Neighbor-Degree Diagnostics for Sparse Random Graphs",
+            "id": "https://doi.org/10.48550/arxiv.2607.26624"
+          }
+        ]
+      },
+      {
+        "query": "total domination number maximum ev-degree graph center",
+        "url": "https://api.openalex.org/works?search=total+domination+number+maximum+ev-degree+graph+center&per_page=15&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year",
+        "total": 568,
+        "screened": [
+          {
+            "title": "On ve -degrees and ev -degrees in graphs",
+            "id": "https://doi.org/10.1016/j.disc.2016.07.008"
+          },
+          {
+            "title": "On Two Open Problems on Double Vertex-Edge Domination in Graphs",
+            "id": "https://doi.org/10.3390/math7111010"
+          },
+          {
+            "title": "Edge-vertex domination and total edge domination in trees",
+            "id": "https://openalex.org/W3125084622"
+          },
+          {
+            "title": "Further Results on Total Edge‐Vertex Domination",
+            "id": "https://doi.org/10.1155/2022/5439610"
+          },
+          {
+            "title": "A Survey on Characterizing Trees Using Domination Number",
+            "id": "https://doi.org/10.3390/math10132173"
+          },
+          {
+            "title": "Optimizing Electric Vehicle Charging Station Placement in Banyumas Using Graph Domination Theory",
+            "id": "https://doi.org/10.30829/zero.v9i3.25502"
+          },
+          {
+            "title": "Complexity and Approximability of Edge-Vertex Domination in UDG",
+            "id": "https://doi.org/10.48550/arxiv.2111.13552"
+          },
+          {
+            "title": "Symmetry-Adapted Domination Indices: The Enhanced Domination Sigma Index and Its Applications in QSPR Studies of Octane and Its Isomers",
+            "id": "https://doi.org/10.3390/sym15061202"
+          },
+          {
+            "title": "Vertex-Edge and Edge-Vertex Parameters in Graphs",
+            "id": "https://openalex.org/W624159443"
+          },
+          {
+            "title": "(1,j) -set problem in graphs",
+            "id": "https://doi.org/10.1016/j.disc.2016.04.008"
+          },
+          {
+            "title": "Sampling from Potts on random graphs of unbounded degree via random-cluster dynamics",
+            "id": "https://doi.org/10.1214/23-aap1939"
+          },
+          {
+            "title": "Graph and Directed Graph Augmentation Problems",
+            "id": "https://openalex.org/W2590891731"
+          },
+          {
+            "title": "Knowledge graph construction from texts with an explainable, human-centered Artificial Intelligence",
+            "id": "https://doi.org/10.70675/d79a0117z528cz428az8c79z997cc9e7dbdc"
+          },
+          {
+            "title": "A survey of automated conjectures in spectral graph theory",
+            "id": "https://doi.org/10.1016/j.laa.2009.06.015"
+          },
+          {
+            "title": "Determining Electrical Vehicle Charging Stations using Dominance in Neutrosophic Fuzzy Directed Graphs",
+            "id": "https://doi.org/10.29020/nybg.ejpam.v18i1.5675"
+          }
+        ]
+      },
+      {
+        "query": "total domination diameter two self-centered graphs order maximum degree bound",
+        "url": "https://api.openalex.org/works?search=total+domination+diameter+two+self-centered+graphs+order+maximum+degree+bound&per_page=15&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year",
+        "total": 660,
+        "screened": [
+          {
+            "title": "Domination in token graphs of graphs with domination number two",
+            "id": "https://doi.org/10.48550/arxiv.2611.15124"
+          },
+          {
+            "title": "On the Outer Independent Total Double Roman Domination in Graphs",
+            "id": "https://doi.org/10.1007/s00009-023-02317-1"
+          },
+          {
+            "title": "The Results on Vertex Domination in Fuzzy Graphs",
+            "id": "https://doi.org/10.20944/preprints201804.0085.v1"
+          },
+          {
+            "title": "Independent domination in finitely defined classes of graphs: Polynomial algorithms",
+            "id": "https://doi.org/10.1016/j.dam.2013.08.030"
+          },
+          {
+            "title": "Studies on some generalizations of line graph and the power domination problem in graphs",
+            "id": "https://openalex.org/W2258872926"
+          },
+          {
+            "title": "Asymptotics of cover times via Gaussian free fields: Bounded-degree graphs and general trees",
+            "id": "https://doi.org/10.1214/12-aop822"
+          },
+          {
+            "title": "Bipartite Diametrical Graphs of Diameter 4 and Extreme Orders",
+            "id": "https://doi.org/10.1155/2008/468583"
+          },
+          {
+            "title": "Primitive diameter 2-critical graphs",
+            "id": "https://doi.org/10.2298/pim2429021r"
+          },
+          {
+            "title": "Intersection graph of gamma sets in the total graph",
+            "id": "https://doi.org/10.7151/dmgt.1611"
+          },
+          {
+            "title": "A note on Second Degrees in Graphs",
+            "id": "https://doi.org/10.19184/ijc.2023.7.2.3"
+          },
+          {
+            "title": "Characterization and chromatic number of triangle-free graphs with diameter 2",
+            "id": "https://doi.org/10.48550/arxiv.2606.03267"
+          },
+          {
+            "title": "Graph Coloring Based on Degree-Dominance Property",
+            "id": "https://doi.org/10.5391/ijfis.2025.25.4.406"
+          },
+          {
+            "title": "On two eccentricity-based topological indices of graphs",
+            "id": "https://doi.org/10.1016/j.dam.2017.08.010"
+          },
+          {
+            "title": "Energy of graphs : the Eigen-complete difference ratio with its asymptotic domination and area aspects.",
+            "id": "https://openalex.org/W2896554447"
+          },
+          {
+            "title": "Self-stabilizing algorithms for graph parameters",
+            "id": "https://doi.org/10.70675/2fcdb473zcde2z474bzbdfdz860a99f6116c"
+          }
+        ]
+      }
+    ],
+    "arxiv": [
+      {
+        "query": "all:\"Graffiti.pc\" AND all:\"total domination\"",
+        "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Graffiti.pc%22+AND+all%3A%22total+domination%22&start=0&max_results=20",
+        "total": "1",
+        "screened": [
+          {
+            "title": "Settling the total domination-annihilation conjecture for graphs with minimum degree two",
+            "id": "http://arxiv.org/abs/2609.10795v2"
+          }
+        ]
+      },
+      {
+        "query": "all:\"total domination\" AND (all:\"ev-degree\" OR all:\"edge-vertex degree\")",
+        "url": "https://export.arxiv.org/api/query?search_query=all%3A%22total+domination%22+AND+%28all%3A%22ev-degree%22+OR+all%3A%22edge-vertex+degree%22%29&start=0&max_results=20",
+        "total": "0",
+        "screened": []
+      }
+    ]
+  },
+  "s2_citing_ev_degree": {
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.disc.2016.07.008/citations?fields=title%2Cabstract%2Cyear%2CexternalIds&limit=100",
+    "returned": 86,
+    "next": null,
+    "works": [
+      {
+        "title": "Multiplicative neighborhood degree based indices of carbon nanostructures",
+        "doi": "10.1007/s11696-026-04700-0",
+        "s2": "eac1b98387f64aa00d90f30568ad3ad69888afb4",
+        "candidate": false
+      },
+      {
+        "title": "Assessing the effectiveness of Vertex- and Edge-Degree-Based Topological Indices for Modeling Physical Properties of Mononuclear Aromatic Hydrocarbons",
+        "doi": "10.1155/ijmm/2868858",
+        "s2": "0dcd576074f78c7b090033f5faa84bbce0534c1b",
+        "candidate": false
+      },
+      {
+        "title": "On topological characterization of Bismuth tri-Iodide using topological indices and MATLAB",
+        "doi": "10.1007/s11696-025-04174-6",
+        "s2": "ba6d0f66ac2d9dbbc77581a5309e218a664d6328",
+        "candidate": false
+      },
+      {
+        "title": "Edge-vertex degree based Zagreb index and graph operations",
+        "doi": null,
+        "s2": "f45342ec9ae8977c721da41b83d3df09266b96ec",
+        "candidate": false
+      },
+      {
+        "title": "ev-degree and ve-degree based Topological Indices of Silicon Carbide Structures",
+        "doi": "10.1007/s12633-025-03299-3",
+        "s2": "0e8764e201248f03067c35df56dfebf2bd4e78b6",
+        "candidate": false
+      },
+      {
+        "title": "On the Forgotten Eccentricity Connectivity Topological Index of Pseudo-regular Graphs",
+        "doi": "10.36948/ijfmr.2025.v07i01.36357",
+        "s2": "ddf244564f6cd9851254a656ad5657463fec74de",
+        "candidate": false
+      },
+      {
+        "title": "On the vv-degree based first Zagreb index of graphs",
+        "doi": "10.1080/09728600.2024.2437774",
+        "s2": "6fa4f30d5295a8dd1b7d29cc05859939ad96c9fd",
+        "candidate": false
+      },
+      {
+        "title": "Statistical analysis of topological indices in linear phenylenes for predicting physicochemical properties using algorithms",
+        "doi": "10.1038/s41598-024-70187-y",
+        "s2": "de8724aae519c88b8eb99a41da99396e558e6880",
+        "candidate": false
+      },
+      {
+        "title": "Topological Indices and QSPR/QSAR Analysis of Some Drugs Being Investigated for the Treatment of Alzheimer's Disease Patients",
+        "doi": "10.21123/bsj.2024.10866",
+        "s2": "761ed14d94848feca6baa7fe147c6505d0d2640e",
+        "candidate": false
+      },
+      {
+        "title": "Structure‐property modeling of pharmacokinetic characteristics of anticancer drugs via topological indices, multigraph modeling and multi‐criteria decision making",
+        "doi": "10.1002/qua.27428",
+        "s2": "5f349d94f10328f833402b0acb1b3c91e348a2f8",
+        "candidate": false
+      },
+      {
+        "title": "Investigating the properties of octane isomers by novel neighborhood product degree-based topological indices",
+        "doi": "10.3389/fphy.2024.1369939",
+        "s2": "d6bc3b0166431b5975d60e8b52d385a2b98c11d9",
+        "candidate": false
+      },
+      {
+        "title": "Interconnection network analysis through ve-degree-based information functional entropy and complexity",
+        "doi": "10.1140/epjp/s13360-023-04725-4",
+        "s2": "8968a8be35c86fda29577cf1e56da57c44dc7007",
+        "candidate": false
+      },
+      {
+        "title": "Chemical applicability and computation of K-Banhatti indices for benzenoid hydrocarbons and triazine-based covalent organic frameworks",
+        "doi": "10.1038/s41598-023-45061-y",
+        "s2": "cc1f0e29f2a272c0c2a4aab90d6b2398f77f082e",
+        "candidate": false
+      },
+      {
+        "title": "A comparison between certain graph parameters of biswapped networks and their maximal twin-preserving subgraphs with applications in determining complexity",
+        "doi": "10.1088/1361-6501/acffe7",
+        "s2": "59b31c36ff9cd3d4e3fcd871ede7a41f5a15f010",
+        "candidate": false
+      },
+      {
+        "title": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" id=\"M1\">\n                     <msub>\n                        <mrow>\n                           <mi>M</mi>\n                        </mrow>\n                        <mrow>\n                           <mi>v</mi>\n                           <mi>e</mi>\n      ",
+        "doi": "10.1155/2023/6636380",
+        "s2": "ba242c4d14881fc5c63a2453161b4fc70263d04e",
+        "candidate": false
+      },
+      {
+        "title": "On Vertex-Edge Degree Based Properties of Sierpinski Graphs",
+        "doi": "10.47495/okufbed.1099362",
+        "s2": "379e44428005bbec37aa001412c8b64deeabfffb",
+        "candidate": false
+      },
+      {
+        "title": "On Degree-Based Topological Indices of Carbon Nanocones",
+        "doi": "10.1021/acsomega.2c06287",
+        "s2": "0cd3ff58daa0e33a7f7684dd528b8c3b1b278869",
+        "candidate": false
+      },
+      {
+        "title": "On ve-Degree Irregularity Index of Graphs and Its Applications as Molecular Descriptor",
+        "doi": "10.3390/sym14112406",
+        "s2": "3973071d1e79aa4670ab37b2b4ad1ca46242ed6d",
+        "candidate": false
+      },
+      {
+        "title": "Study of Ge‐Sb‐Te Superlattice Structure Based on Topological Descriptors",
+        "doi": "10.1155/2022/5747464",
+        "s2": "bd34e328e61e8fd5f6c7822f5fa37fde6bac4ca1",
+        "candidate": false
+      },
+      {
+        "title": "Ve‐Degree, Ev‐Degree, and Degree‐Based Topological Indices of Fenofibrate",
+        "doi": "10.1155/2022/4477808",
+        "s2": "e4f385317561c6a4e17a061facabed53782a6c46",
+        "candidate": false
+      },
+      {
+        "title": "Chemical Applicability of Newly Introduced Topological Invariants and Their Relation with Polycyclic Compounds",
+        "doi": "10.1155/2022/5867040",
+        "s2": "b73e245464928a8f29f61991831690ab2140e4d9",
+        "candidate": false
+      },
+      {
+        "title": "Comparative Study of Y‐Junction Nanotubes with Vertex‐Edge Based Topological Descriptors",
+        "doi": "10.1155/2022/2383074",
+        "s2": "e4614bb0d4383cac5afb373a4514d85afdb9f1c7",
+        "candidate": false
+      },
+      {
+        "title": "QSPR Study of Ve-Degree Based End Vertice Edge Entropy Indices with Physio-Chemical Properties of Breast Cancer Drugs",
+        "doi": "10.1080/10406638.2022.2086272",
+        "s2": "9e0da91bd6562b2a5e9fe822715c7586f93e1ab4",
+        "candidate": false
+      },
+      {
+        "title": "On Topological Descriptors of Polycyclic Aromatic Benzenoid Systems",
+        "doi": "10.1080/10406638.2022.2086273",
+        "s2": "aa374f071192b39dc989f422e6bbfe362c7c56f2",
+        "candidate": false
+      },
+      {
+        "title": "On Valency Based Topological Properties of the Starphene <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si172.svg\"><mml:mrow><mml:mi mathvariant=\"italic\">St</mml:mi><mml:mo stretchy=\"true\">[</mml:mo><mml:mi>n</mml:mi><mml:mo>,</mml:mo><mml:mi>m</mml:mi><mml:mo>,</mml:mo><mml:mi>l</",
+        "doi": "10.1016/j.arabjc.2022.104054",
+        "s2": "231a33878b815be89dc1827233aee42ea301d523",
+        "candidate": false
+      },
+      {
+        "title": "On Vertex-Edge Eccentric Connectivity Index of Wheel related and Windmill Graphs",
+        "doi": "10.14445/22315373/ijmtt-v68i4p508",
+        "s2": "48db47f296f8658c260a104258cb72d8287bc12f",
+        "candidate": false
+      },
+      {
+        "title": "Topological Attributes of Silicon Carbide <math xmlns=\"http://www.w3.org/1998/Math/MathML\" id=\"M1\">\n                     <mtext>Si</mtext>\n                     <msub>\n                        <mrow>\n                           <mtext>C</mtext>\n                        </mrow>\n                        <m",
+        "doi": "10.1155/2022/3188993",
+        "s2": "f920efb71036e49f0fd7247bb29a7733b404c292",
+        "candidate": false
+      },
+      {
+        "title": "On Neighborhood Degree-Based Topological Analysis of Polyphenylene Network",
+        "doi": "10.1155/2022/1951226",
+        "s2": "1793666036d926c7579f29e72a785b66b84bda39",
+        "candidate": false
+      },
+      {
+        "title": "Vertex‐Edge‐Degree‐Based Topological Properties for Hex‐Derived Networks",
+        "doi": "10.1155/2022/7025480",
+        "s2": "6851942ae4242a92257d41cd5f1b783917ac568b",
+        "candidate": false
+      },
+      {
+        "title": "Computation of edge- and vertex-degree-based topological indices for tetrahedral sheets of clay minerals",
+        "doi": "10.1515/mgmc-2022-0007",
+        "s2": "ff0cb28b1b0a4320ecb5721d1bb509298e239b0e",
+        "candidate": false
+      },
+      {
+        "title": "Study of Vanadium Carbide Structures Based on Ve and Ev-Degree Topological Indices",
+        "doi": "10.1155/2021/7189918",
+        "s2": "2c0de105f15f5717cef54d91d3c633678f61f36c",
+        "candidate": false
+      },
+      {
+        "title": "Topological Properties of Curcumin and Hyaluronic Acid Conjugated Molecular Structure: An Anti-Cancer Drug",
+        "doi": "10.1080/10406638.2021.2014530",
+        "s2": "6d6de01fed838b80ab43d2f0801f480843081165",
+        "candidate": false
+      },
+      {
+        "title": "A study of VE and EV degree based topological indices of transition metal tetra-cyano benzene structure",
+        "doi": "10.1016/j.aej.2021.12.001",
+        "s2": "c5d04b1fe3a811d6f093b6fed8a31a4a7820f5f9",
+        "candidate": false
+      },
+      {
+        "title": "Quantitative structure–property relationship of Ev‐degree and Ve‐degree based topological indices with physico‐chemical properties of benzene derivatives and application",
+        "doi": "10.1002/qua.26851",
+        "s2": "117573e16bd73cb33662a2a131b2f7f10d6a049f",
+        "candidate": false
+      },
+      {
+        "title": "On Degree Based Topological Indices of Polycyclic Certain Interconnection Networks",
+        "doi": "10.1080/10406638.2021.2003411",
+        "s2": "538cba73a2aeb61ac2fe6a48853e3eb4b658dfb0",
+        "candidate": false
+      },
+      {
+        "title": "Degree-Based Topological Properties of Molecular Polymeric Networks Composed by Sierpinski Networks",
+        "doi": "10.1155/2021/2066815",
+        "s2": "f39121f33184a7187bfa6f5947ca0b1f54f8a73c",
+        "candidate": false
+      },
+      {
+        "title": "On Analysis and Computation of Degree-Based Topological Invariants for Cyclic Mesh Network",
+        "doi": "10.1155/2021/1290881",
+        "s2": "e980c844aee8da54f1c4849572a15ea61595c687",
+        "candidate": false
+      },
+      {
+        "title": "On Ve-Degree and Ev-Degree Topological Properties of Hyaluronic Acid‐Anticancer Drug Conjugates with QSPR",
+        "doi": "10.1155/2021/3860856",
+        "s2": "9b86bc6170865a118936bc8069cf72fa2a1286d7",
+        "candidate": false
+      },
+      {
+        "title": "ON VE-DEGREE AND EV-DEGREE BASED TOPOLOGICAL INDICES OF CERTAIN OTIS BISWAPPED NETWORK",
+        "doi": "10.37418/amsj.10.6.15",
+        "s2": "0417a2a8bd077e2cdb447fa2b3db9aa0a62b88f9",
+        "candidate": false
+      },
+      {
+        "title": "Quantitative structure-property relationships (QSPR) of valency based topological indices with Covid-19 drugs and application",
+        "doi": "10.1016/J.ARABJC.2021.103240",
+        "s2": "29f33c67ed3e983e7eace5846a27c8a0056c4332",
+        "candidate": false
+      },
+      {
+        "title": "On Ve -Degree and Ev -Degree Based Topological Indices for the Series of Benzenoid Graphs",
+        "doi": "10.1080/10406638.2021.1926294",
+        "s2": "355b1f384155eb5cc3d7643f698d68e7999f82e9",
+        "candidate": false
+      },
+      {
+        "title": "A Study of Hexagon Star Network with Vertex-Edge-Based Topological Descriptors",
+        "doi": "10.1155/2021/9911308",
+        "s2": "4f54bac8b5e7d1a4d9b7d71afe60ab3b5b2d7d6b",
+        "candidate": false
+      },
+      {
+        "title": "Valency-Based Topological Properties of Linear Hexagonal Chain and Hammer-Like Benzenoid",
+        "doi": "10.1155/2021/9939469",
+        "s2": "2160b5de6621c861108cbc4a50f124e2da5d0851",
+        "candidate": false
+      },
+      {
+        "title": "On k-total distance degrees and k-total Wiener polarity index",
+        "doi": "10.1080/02522667.2021.1896652",
+        "s2": "fd086bffa70b772a36d7f838ec678c1e62a6e260",
+        "candidate": false
+      },
+      {
+        "title": "Topological Study of Hydroxychloroquine Conjugated Molecular Structure Used for Novel Coronavirus (COVID-19) Treatment",
+        "doi": "10.1080/10406638.2021.1873807",
+        "s2": "22806ac8e6f47041bd192a45a5154eec4c55e353",
+        "candidate": false
+      },
+      {
+        "title": "On topological properties of hierarchical hypercube network based on Ve and Ev degree",
+        "doi": "10.1515/mgmc-2021-0022",
+        "s2": "b00cbf93e827490ae57ed76b3f45b5ecfc0664e4",
+        "candidate": false
+      },
+      {
+        "title": "Topological Study of Polycyclic Graphite Carbon Nitride",
+        "doi": "10.1080/10406638.2020.1857271",
+        "s2": "a599e911c233ede404f7e158589d8a967f9c2f37",
+        "candidate": false
+      },
+      {
+        "title": "On Molecular Descriptors of Polycyclic Aromatic Hydrocarbon",
+        "doi": "10.1080/10406638.2020.1867203",
+        "s2": "7116892a428e7dbeb8b7f539ed6b106d5092bb6a",
+        "candidate": false
+      },
+      {
+        "title": "Vertex-edge domination in cubic graphs",
+        "doi": "10.1016/j.disc.2020.112075",
+        "s2": "7acce5a0b767a0637f06bbbbac73c53ec96b9052",
+        "candidate": true
+      },
+      {
+        "title": "On Ve-Degree and Ev-Degree Based Topological Properties of H-Naphtalenic Nanotube",
+        "doi": "10.1080/10406638.2020.1834412",
+        "s2": "205e2d05c79097dbd221fa89832ae8e22f77f96f",
+        "candidate": false
+      },
+      {
+        "title": "Comparative Study of ve-Degree and ev-Degree Topological Descriptors for Benzene Ring Embedded in P-Type-Surface in 2D Network",
+        "doi": "10.1080/10406638.2020.1834415",
+        "s2": "6d8a7d16373ca4d77c43dcb7907b2e17768bc4eb",
+        "candidate": false
+      },
+      {
+        "title": "Topological Properties of Polycyclic Aromatic Nanostars Dendrimers",
+        "doi": "10.1080/10406638.2020.1821227",
+        "s2": "5c91d4f9fb12bdd413e16b599e4cb6dc5c099b0c",
+        "candidate": false
+      },
+      {
+        "title": "Topological Properties of Doxorubicin Conjugated PEG-PAsp Copolymer Molecular Structure Used in Cancer Treatment",
+        "doi": "10.1080/10406638.2020.1791918",
+        "s2": "5b26dfca4a23af4c12570ff242d2953b40e08060",
+        "candidate": false
+      },
+      {
+        "title": "On Ve-Degree and Ev-Degree Based Topological Properties of Single Walled Titanium Dioxide Nanotube",
+        "doi": "10.1007/s10876-020-01842-3",
+        "s2": "f47ff8ed0270328fe96f239249e1b631371cb6a4",
+        "candidate": false
+      },
+      {
+        "title": "On Ve-degree molecular properties of copper oxide",
+        "doi": "10.1080/02522667.2020.1747191",
+        "s2": "ab604f96f4ffbb39900b5abbf2afc135dfb2d938",
+        "candidate": false
+      },
+      {
+        "title": "On Some Ve-Degree and Harmonic Molecular Topological Properties of Carborundum",
+        "doi": "10.14500/aro.10560",
+        "s2": "cd0a18c80efeb598038f03ad3e168efb2b39ca2d",
+        "candidate": false
+      },
+      {
+        "title": "On Degree Based Topological Properties of Two Carbon Nanotubes",
+        "doi": "10.1080/10406638.2020.1753221",
+        "s2": "f26b479c3a5755ba687856cdd4761bb85b6355d2",
+        "candidate": false
+      },
+      {
+        "title": "On Ve-Degree and Ev-Degree Based Topological Properties of Silicon Carbide Si2C3-II[p, q]",
+        "doi": "10.1080/10406638.2020.1747095",
+        "s2": "86d2d5bd3f8f15ae1c843492fd233bc5cd8a95e4",
+        "candidate": false
+      },
+      {
+        "title": "Vertex-Edge Domination in Unit Disk Graphs",
+        "doi": "10.1007/978-3-030-39219-2_6",
+        "s2": "0215cba607e821b2efd9873dcf06a53b94731908",
+        "candidate": true
+      },
+      {
+        "title": "On Two Open Problems on Double Vertex-Edge Domination in Graphs",
+        "doi": "10.3390/math7111010",
+        "s2": "5f8452e61ca49e3cfc5c4c54c8712b337418f9bc",
+        "candidate": true
+      },
+      {
+        "title": "On Ev-Degree and Ve-Degree Topological Properties of Tickysim Spiking Neural Network",
+        "doi": "10.1155/2019/8429120",
+        "s2": "ffb07f1d54d224e6c683b7ba3d2a467b8fb40f63",
+        "candidate": false
+      },
+      {
+        "title": "On ve-degree and ev-degree of graphs",
+        "doi": "10.1016/j.disopt.2018.07.002",
+        "s2": "b35f16876f191b923c58fb83fce35557bbd7232a",
+        "candidate": false
+      },
+      {
+        "title": "On the degree pairs of a graph",
+        "doi": null,
+        "s2": "3d715105df8eabcf7919e7b45df42fd09f5373f1",
+        "candidate": false
+      },
+      {
+        "title": "Vertex-edge domination in graphs",
+        "doi": "10.1007/S00010-018-0609-9",
+        "s2": "89ced1bd699dd8aca04495d8e21f4f317b22e37f",
+        "candidate": true
+      },
+      {
+        "title": "Vertex-edge domination in graphs",
+        "doi": "10.1007/s00010-018-0609-9",
+        "s2": "6e0e0e73a822c89d1de164178d9f8d326f478246",
+        "candidate": true
+      },
+      {
+        "title": "On ve-degree molecular topological properties of silicate and oxygen networks",
+        "doi": "10.1504/IJCSM.2018.10011733",
+        "s2": "5158c69aa5086ff4e210f4d8515cb5a42d3ec3e9",
+        "candidate": false
+      },
+      {
+        "title": "On ve -Degree and ev -Degree Zagreb Indices of Titania Nanotubes",
+        "doi": "10.11648/J.AJCHE.20170506.18",
+        "s2": "08b8e933a7f8ed673d977357f9d4fa5c79574bd5",
+        "candidate": false
+      },
+      {
+        "title": "A New Tool for QSPR Researches: ev-degree Randić Index",
+        "doi": "10.18466/CBAYARFBE.339313",
+        "s2": "ac6e9912a7f5ad91d01cf59b8a0126a4285aff66",
+        "candidate": false
+      },
+      {
+        "title": "On ev-degree and ve-degree topological indices",
+        "doi": "10.20944/PREPRINTS201701.0047.V1",
+        "s2": "ca7f2346f10be5f2cb94ac0eb4da222bf318403e",
+        "candidate": false
+      },
+      {
+        "title": "Biswapped Networks and Their Maximal Twin-Preserving Subgraphs With a Motivation on Connection Number in Network-Based Approaches",
+        "doi": "10.1109/ACCESS.2024.3409420",
+        "s2": "f294d940156dc6d88d24a30fd32a016190c2ae87",
+        "candidate": false
+      },
+      {
+        "title": "On Vertex-Edge-Degree Topological Descriptors for Certain Crystal Networks",
+        "doi": "10.32604/csse.2022.018534",
+        "s2": "7d7e7555dd95cd975fd49a5b52c5350c2b85f44b",
+        "candidate": false
+      },
+      {
+        "title": "A Study of Cellular Neural Networks with Vertex-Edge Topological Descriptors",
+        "doi": "10.32604/cmc.2022.020384",
+        "s2": "8f0cee2cb7ba904d9987fb5ee272698d5ce77620",
+        "candidate": false
+      },
+      {
+        "title": "ve-degree, ev-degree and First Zagreb Index Entropies of Graphs",
+        "doi": null,
+        "s2": "c6ae54f02a4440c1c0fc2b87ecc6fc69c307b460",
+        "candidate": false
+      },
+      {
+        "title": "Computation of Vertex-Edge Degree Based Topological Descriptors for Metal Trihalides Network",
+        "doi": "10.1109/ACCESS.2021.3076036",
+        "s2": "23189e1fe4bfa2f06f891bddd7f53da1ed141fd2",
+        "candidate": false
+      },
+      {
+        "title": "Computation of Vertex-Edge Degree Based Topological Descriptors for Hex-Derived Networks",
+        "doi": "10.1109/ACCESS.2021.3086451",
+        "s2": "8433112a0747b266d0a0df7f5fc543d08631455c",
+        "candidate": false
+      },
+      {
+        "title": "On Topological Indices for Swapped Networks Modeled by Optical Transpose Interconnection System",
+        "doi": "10.1109/ACCESS.2020.3034439",
+        "s2": "4ec6f230a32d9a27429245da3626ff2e69203a8a",
+        "candidate": false
+      },
+      {
+        "title": "Graph Indices",
+        "doi": "10.4018/978-1-5225-9380-5.ch003",
+        "s2": "048eda22b89fd522bb2305c7a1ab401641cc5f91",
+        "candidate": false
+      },
+      {
+        "title": "COMPUTING ev-DEGREE AND MULTIPLICATIVE ev-DEGREE INDICES OF CERTAIN CHEMICAL STRUCTURES.",
+        "doi": "10.29121/ijesrt.v9.i7.2020.7",
+        "s2": "7af6ff19f96200735dda0479d3de9b10b374c43e",
+        "candidate": false
+      },
+      {
+        "title": "On ev − Degree and ve − Degree Topological Indices",
+        "doi": null,
+        "s2": "dc02a9253b5f1609a285afa08eae0facd9cf2c1d",
+        "candidate": false
+      },
+      {
+        "title": "On Molecular Topologıcal Propertıes Of Alkylating Agents Based Antıcancer Drug Candıdates Vıa Some VE-Degree Topologıcal Indıces.",
+        "doi": "10.2174/1573409915666190807145908",
+        "s2": "d834d1c1f9f3c6fef82907612dfcab6ac81069eb",
+        "candidate": false
+      },
+      {
+        "title": "N ov 2 01 8 On the degree pairs of a graph",
+        "doi": null,
+        "s2": "0f473d4aeea701ba7225b36f7aa9272adf03e83f",
+        "candidate": false
+      },
+      {
+        "title": "Computing the F-ve-degree Index and its Polynomial of Dominating Oxide and Regular Triangulate Oxide Networks",
+        "doi": "10.22457/ijfma.v16n1a1",
+        "s2": "895632765c1d5a0f8f4c4530c603e2c278db3216",
+        "candidate": true
+      },
+      {
+        "title": "Edge-vertex degree based Zagreb index and graph operations",
+        "doi": null,
+        "s2": "a4738182d8411e1e30aa0b7b13dac06f39bd512f",
+        "candidate": false
+      },
+      {
+        "title": "Algorithms of Comparative Analysis of Two Invariants of a Graph",
+        "doi": null,
+        "s2": "ebe0911f43365a4006016afc3fb2b2ff8d534a77",
+        "candidate": false
+      },
+      {
+        "title": "Topological Indices and QSPR/QSAR Analysis of Some Drugs Topological Indices and QSPR/QSAR Analysis of Some Drugs Being Investigated for the Treatment of Alzheimer's Disease Being Investigated for the Treatment of Alzheimer's Disease Patients Patients",
+        "doi": null,
+        "s2": "476816a43b570916838a7375b45efe0bee6919b7",
+        "candidate": false
+      },
+      {
+        "title": "Leap Zagreb Eccentricity Connectivity Indices of Pseudo-Regular Graphs",
+        "doi": null,
+        "s2": "3caff8b3a5ae7ed0e50e8e9245336dde93337c4c",
+        "candidate": false
+      }
+    ]
+  },
+  "ranking_limit_note": "15 records per Crossref or OpenAlex query, and up to 20 per arXiv API query. See the accompanying priority report for scope."
+}
