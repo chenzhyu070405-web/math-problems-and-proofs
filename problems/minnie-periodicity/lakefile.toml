@@ -1,6 +1,6 @@
 name = "minnie_periodicity"
 version = "1.0.0"
-defaultTargets = ["Minnie", "Cycles"]
+defaultTargets = ["Minnie", "Cycles", "ManyMinnie"]
 
 [leanOptions]
 autoImplicit = false
@@ -11,3 +11,6 @@ name = "Minnie"
 
 [[lean_lib]]
 name = "Cycles"
+
+[[lean_lib]]
+name = "ManyMinnie"

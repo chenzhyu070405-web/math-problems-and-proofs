@@ -1,8 +1,8 @@
-#set document(title: "Eventual periods in two-heap MINNIE", author: ("Zhiyu Chen", "ChatGPT"), keywords: ("combinatorial games", "Sprague–Grundy function", "eventual periodicity", "Lean"))
+#set document(title: "Eventual periods in MINNIE", author: ("Zhiyu Chen", "ChatGPT"), keywords: ("combinatorial games", "Sprague–Grundy function", "eventual periodicity", "Lean"))
 #set page(paper: "us-letter", margin: (top: 0.85in, bottom: 0.85in, left: 1.02in, right: 1.02in),
   header: context if counter(page).get().first() > 1 [
     #set text(size: 8.5pt)
-    Zhiyu Chen and ChatGPT #h(1fr) Eventual periods in two-heap MINNIE
+    Zhiyu Chen and ChatGPT #h(1fr) Eventual periods in MINNIE
   ], footer: align(center, context text(size: 9pt, str(counter(page).get().first()))))
 #set text(font: "New Computer Modern", size: 11.5pt, lang: "en")
 #set par(justify: true, leading: 0.72em, spacing: 0.93em)
@@ -15,15 +15,15 @@
 #let ref(n) = text(size: 10pt)[#link(label("ref" + str(n)))[\[#n\]]]
 
 #align(center)[
-  #text(size: 23pt, weight: "bold")[Eventual periods in two-heap MINNIE] \
+  #text(size: 23pt, weight: "bold")[Eventual periods in MINNIE] \
   #v(0.35em)
   #text(size: 13pt)[Zhiyu Chen, ChatGPT] \
   #v(0.08em)
-  #text(size: 10pt)[1 December 2026]
+  #text(size: 10pt)[1 December 2026; revised 5 December 2026]
 ]
 #v(0.35em)
 #block(inset: (x: 0.24in))[
-  *Abstract.* Mullen and Nowakowski asked whether each row and column of the two-heap MINNIE nim-value table is eventually periodic. We prove this for every positive index. On any fixed strip, all rows have a common eventual period, with an explicit bound on the sum of the onset and period. The key step removes the unbounded one-heap option from the recurrence without changing its minimum excluded value. The least period of row $r$ exceeds $r$, so no period works for all rows. Rows 1 through 6 have least periods 2, 4, 4, 36, 72, and 144, respectively. The general theorem and these six certificates are verified in Lean 4.
+  *Abstract.* Mullen and Nowakowski asked whether each row and column of the two-heap MINNIE nim-value table is eventually periodic. We prove this for every positive index. On any fixed strip, all rows have a common eventual period, with an explicit bound on the sum of the onset and period. The key step removes the unbounded one-heap option from the recurrence without changing its minimum excluded value. The least period of row $r$ exceeds $r$, so no period works for all rows. Rows 1 through 6 have least periods 2, 4, 4, 36, 72, and 144, respectively. For arbitrarily many heaps, fixing all but one heap also gives eventual periodicity, with a common period on each finite box of fixed heap sizes. When the fixed heaps have sizes 2 and 3, the remaining heap has earliest onset 7 and least period 4. The general theorems and exact certificates are verified in Lean 4.
 ]
 
 = 1. The question and the strip theorem
@@ -90,7 +90,28 @@ All six words have lengths dividing 144 and all prefixes end by column 58. The o
 
 To verify minimality, observe that if a sequence has period $p>0$ from $A$, any other eventual period $q>0$ already works from $A$. For $n>=A$, shift $n$ and $n+q$ forward by a sufficiently large multiple of $p$ into the $q$-periodic tail, apply $q$ there, and shift back. For each $1<=q<p_r$, the certificate exhibits a mismatch within one rotation of the proposed word. If $A_r>0$, it also checks a mismatch at $A_r-1$ under shift $p_r$. Were another periodic tail to start earlier, the same observation with the periods interchanged would make $p_r$ work there as well. These mismatches thus certify both minima. #h(1fr) $square.stroked$
 
-*Formalization and scope.* The Lean development defines the game by recursion on $r+n$. Its main results are `strip_periodicity`, `rows_and_columns`, `period_exceeds_row`, and `six_exact_cycles`. The #link("https://github.com/chenzhyu070405-web/math-problems-and-proofs/tree/main/problems/minnie-periodicity")[proof files and build instructions] require only Lean 4.28.0. This answers the periodicity part of Question 11, not its separate request for a general closed-form nim-value formula or the paper's conjecture for arbitrarily many heaps.
+*Formalization and scope.* The two-heap Lean development defines the game by recursion on $r+n$. Its main results are `strip_periodicity`, `rows_and_columns`, `period_exceeds_row`, and `six_exact_cycles`. The #link("https://github.com/chenzhyu070405-web/math-problems-and-proofs/tree/main/problems/minnie-periodicity")[proof files and build instructions] require only Lean 4.28.0. This answers the periodicity part of Question 11, not its separate request for a general closed-form nim-value formula or the original authors' separate winning-strategy conjecture.
+
+#pagebreak()
+= 4. Fixing all but one heap
+
+Write $G(a;n)$ for the value of a fixed list of heap sizes $a=(a_1,…,a_k)$ together with one heap of size $n$. Zeros are discarded. Let $m(a)$ be the smallest positive entry of a nonzero list.
+
+#theorem[
+  *Theorem 3 (many-heap strips).* Let $k,W>=1$ and let $a$ range over nonzero lists in $\{0,…,W\}^k$. Put $B=(k+1)W$ and $C=(B+1)^((W+1)^k W)$. There are integers $N>=0$ and $p>=1$ with $N+p<=B+W+1+C$ such that $G(a;n+p)=G(a;n)$ for every such $a$ and all $n>=N$. Thus any fixed list with a positive entry gives an eventually periodic sequence in the size of the remaining heap.
+]
+
+*Proof.* For $n>B$, legal moves take at most $m(a)<=W$ tokens. A move in the varying heap uses $G(a;n-j)$ with $1<=j<=m(a)$. A move in a fixed heap uses $G(b;n)$ for a list $b$ in the same box with smaller coordinate sum. There are at most $B$ options, so the mex is at most $B$. For all-zero $b$, the option value is $n$. Replacing it by $B+1$ leaves membership of $0$ through $B$, hence the mex, unchanged.
+
+At endpoint $t$, store the last $m(a)$ values for each nonzero list. Compute the next column in increasing order of fixed-coordinate sum. The varying-heap followers are in the stored windows, the other nonzero followers have already been computed in the new column, and the zero-list option is constant. Equal windows at $t,u>=B$ therefore propagate to all later shifts.
+
+From $t=B+W+1$ onward, all stored values are in $\{0,…,B\}$. Pad each window to width $W$ and include a padded zero list. There are $(W+1)^k W$ entries and at most $C$ states. Two of the first $C+1$ states coincide; take the earlier endpoint and the gap as $N$ and $p$. #h(1fr) $square.stroked$
+
+*Example (three heaps).* With $k=2,W=3$, the certificate checks every entry through column 13. The full windows at 9 and 13 match, giving period 4 from 9. Finite comparisons extend the $(2,3)$ tail to 7:
+$ (G((2,3);6), …, G((2,3);12)) = (4,3,2,4,5,3,2). $
+The mismatch at 6 and 10 rules out an earlier onset. The values at 8, 9 and 10 differ from the value at 7, ruling out periods 1, 2 and 3. Both arguments use the period-transfer observation in Section 3. Since $10^12$ is congruent to 8 modulo 4, $G((2,3);10^12)=2$.
+
+*Formalization.* #raw("ManyMinnie.lean") verifies Theorem 3 and the exact example, with the finite certificate checked by kernel reduction. This does not resolve the separate many-heap winning-strategy conjecture.
 
 = References
 

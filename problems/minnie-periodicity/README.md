@@ -1,8 +1,8 @@
-# Eventual periods in two-heap MINNIE
+# Eventual periods in MINNIE
 
-**Zhiyu Chen, ChatGPT** · 1 December 2026 · Research preprint
+**Zhiyu Chen, ChatGPT** · 1 December 2026, revised 5 December 2026 · Research preprint
 
-[Read the paper (PDF)](paper.pdf) · [Typesetting source](paper.typ) · [General proof](Minnie.lean) · [Exact cycle certificates](Cycles.lean)
+[Read the paper (PDF)](paper.pdf) · [Typesetting source](paper.typ) · [General proof](Minnie.lean) · [Exact cycle certificates](Cycles.lean) · [Many-heap extension](ManyMinnie.lean)
 
 Mullen and Nowakowski asked whether the rows and columns of the two-heap MINNIE nim-value table are eventually periodic. The answer is **yes for every positive index**. Index zero is the one-heap game and its values are the nonperiodic sequence 0, 1, 2, …. The result concerns the full Sprague–Grundy value, not just whether the next player can win. [Original question, p. 9](https://math.colgate.edu/~integers/ug8/ug8.pdf#page=9)
 
@@ -13,6 +13,12 @@ For any width $w$, rows $1,\ldots,w$ have a common onset $N$ and period $p>0$ sa
 | Earliest onset (column indices start at 0) | 0 | 1 | 5 | 5 | 3 | 58 |
 | Least positive eventual period | 2 | 4 | 4 | 36 | 72 | 144 |
 
+## Many-heap extension
+
+Fix any finite list of heap sizes with at least one positive entry and vary one additional heap. Its full Sprague–Grundy sequence is eventually periodic. More strongly, for a fixed list length and a common bound on its entries, one onset and period work for every nonzero list in that finite box. Zero entries represent discarded heaps. The revised paper proves this in Section 4.
+
+For fixed heaps 2 and 3, the earliest onset is column **7** and the least positive eventual period is **4**. The cycle is `3, 2, 4, 5`, so $G(2,3,10^{12})=2$.
+
 ## Recheck the proofs
 
 With Lean and Lake available through Elan, run the following commands from this directory. The toolchain file pins Lean 4.28.0. The project uses the standard distribution only, with no Mathlib or third-party Lean packages.
@@ -21,9 +27,10 @@ With Lean and Lake available through Elan, run the following commands from this 
 lake build
 lake env lean Audit.lean
 lake env leanchecker --fresh Cycles
+lake env leanchecker --fresh ManyMinnie
 ```
 
-The first command builds both proof modules. The second prints the axioms of the published statements. The third replays all declarations imported by the certificate module in a fresh kernel environment. The proofs contain no placeholders, project axioms, or native decision procedures. The numerical checks use kernel reduction. To rebuild the typeset paper, use `typst compile paper.typ paper.pdf`.
+The first command builds all three proof modules. The second prints the axioms of the published statements. The last two replay the respective modules and their imports in fresh kernel environments. The proofs contain no placeholders, project axioms, or native decision procedures. The numerical checks use kernel reduction. To rebuild the typeset paper, use `typst compile paper.typ paper.pdf`.
 
 | Claim | Lean declaration |
 | --- | --- |
@@ -35,6 +42,10 @@ The first command builds both proof modules. The second prints the axioms of the
 | Six explicit formulas, valid at every column | `Minnie.Cycles.six_row_formula` |
 | Earliest onsets and least periods, with their numerical values | `Minnie.Cycles.six_exact_cycles`, `Minnie.Cycles.parameter_table` |
 | $G(4,10^{12})=5$ | `Minnie.Cycles.trillion_example` |
+| One onset and period for a finite box of fixed heaps | `ManyMinnie.strip_periodicity` |
+| Eventual periodicity for an arbitrary nonzero fixed list | `ManyMinnie.eventual_periodicity` |
+| Exact onset and least period for the fixed heaps 2 and 3 | `ManyMinnie.three_heap_exact`, `ManyMinnie.three_heap_word` |
+| $G(2,3,10^{12})=2$ | `ManyMinnie.three_heap_trillion` |
 
 ## Scope and prior work
 
